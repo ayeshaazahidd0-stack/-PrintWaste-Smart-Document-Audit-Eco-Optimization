@@ -30,3 +30,27 @@ PrintWaste solves this by auditing documents prior to printing, automatically st
 1. Clone the repository:
    ```bash
    git clone [https://github.com/ayeshaazahidd0-stack/-PrintWaste-Smart-Document-Audit-Eco-Optimization.git](https://github.com/ayeshaazahidd0-stack/-PrintWaste-Smart-Document-Audit-Eco-Optimization.git)
+
+# PrintWaste - Smart Document Audit & Eco-Optimization
+
+PrintWaste is a full-stack computer vision and web application designed to audit documents before printing, automatically stripping ink-heavy backgrounds and quantifying real-time environmental savings. Built for Arbiter Hacks V1.
+
+## Getting Started & Running Locally
+
+### Prerequisites
+* Python 3.8+ installed on your machine.
+
+### Installation & Execution
+1. Clone the repository and navigate into the project folder:
+   ```bash
+   cd PrintWaste
+Install the required dependencies:
+
+Bash
+pip install -r requirements.txt
+Run the application:
+
+Bash
+python app.py
+Access the live dashboard: Open your web browser and navigate to:
+👉 http://127.0.0.1:5000
