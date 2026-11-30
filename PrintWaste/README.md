@@ -29,7 +29,7 @@ PrintWaste solves this by auditing documents prior to printing, automatically st
 ### Installation & Setup
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/ayeshaazahidd0-stack/-PrintWaste-Smart-Document-Audit-Eco-Optimization.git](https://github.com/ayeshaazahidd0-stack/-PrintWaste-Smart-Document-Audit-Eco-Optimization.git)
+  git clone [https://github.com/ayeshaazahidd0-stack/-PrintWaste-Smart-Document-Audit-Eco-Optimization.git](https://github.com/ayeshaazahidd0-stack/-PrintWaste-Smart-Document-Audit-Eco-Optimization.git)
 
 # PrintWaste - Smart Document Audit & Eco-Optimization
 
